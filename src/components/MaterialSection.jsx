@@ -87,7 +87,7 @@ const MaterialSection = () => {
 
         <h2>
           THE MATERIAL JOURNEY
-          <span>BEHIND EVERY PROJECT</span>
+          <span>BEHIND EVERY SUCCESSFUL PROJECT</span>
         </h2>
 
         <p>

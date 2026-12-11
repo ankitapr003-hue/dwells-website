@@ -14,9 +14,9 @@ function CompanyStory() {
         <h2>
           Building the
           <br />
-          <span>foundation of</span>
+          <span>future of</span>
           <br />
-          <span>development.</span>
+          <span>DWELLS.</span>
         </h2>
 
       </div>
@@ -48,7 +48,7 @@ function CompanyStory() {
               <h3>BUILT FOR DEVELOPMENT</h3>
               <p>
                 Materials selected to support residential,
-                commercial and infrastructure requirements.
+                commercial and other infrastructurl requirements.
               </p>
             </div>
           </div>

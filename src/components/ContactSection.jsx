@@ -2,10 +2,10 @@ function Contact() {
   const openWhatsApp = (type) => {
     const messages = {
       product:
-        "Hello DWELLS, I have a Product Query. Please help me choose the right raw materials/products for my requirement.",
+        "Hello DWELLS, I have a Product Query. Please help me choose the right raw materials for my requirement.",
 
       career:
-        "Hello DWELLS, I have a Career Query. Please share the current career opportunities."
+        "Hello DWELLS , Please share the current career opportunities."
     };
 
     const message = messages[type];
@@ -70,7 +70,7 @@ ${requirement}
 
             <p>
               Tell us what you are building. Whether it is a home,
-              apartment, office, commercial space, road or larger
+              apartment, office, commercial space,bridge , road or larger
               infrastructure project, our team can help you identify
               suitable materials and products.
             </p>

@@ -4,9 +4,9 @@ import "./ProjectShowcase.css";
 const slides = [
   {
     number: "01",
-    category: "MATERIAL UNLOADING",
+    category: "A PARTNER IN CONSTRUCTION",
     title: "RAW MATERIALS",
-    highlight: "ARRIVE AT SITE.",
+    highlight: "DELIVERED TO YOUR SITE ON TIME.",
     description:
       "Construction materials are transported and unloaded at the required project location, ready for the next stage.",
     materials: "CEMENT • STEEL • BRICKS • SITE MATERIALS",
@@ -22,7 +22,7 @@ const slides = [
     title: "MATERIALS FOR",
     highlight: "RESIDENTIAL PROJECTS.",
     description:
-      "Residential developments depend on a continuous supply of structural and building materials throughout the project.",
+      "A quick and continuous supply of structure and building materials throughout the project till it's completion.",
     materials: "TMT STEEL • CEMENT • BLOCKS • AGGREGATES",
     image:
       "https://images.pexels.com/photos/7459407/pexels-photo-7459407.jpeg?auto=compress&cs=tinysrgb&w=1920",
@@ -47,9 +47,9 @@ const slides = [
 
   {
     number: "03",
-    category: "RAW MATERIAL DELIVERY",
-    title: "MATERIALS",
-    highlight: "REACH THE SITE.",
+    category: "DELIVER OF RIGHT MATERIALS ",
+    title: "Right MATERIALS",
+    highlight: "ON RIGHT SITE.",
     description:
       "From bulk aggregates and steel to essential construction materials, DWELLS focuses on supplying and moving the materials required at the project location.",
     materials:
@@ -77,9 +77,9 @@ const slides = [
 
   {
     number: "04",
-    category: "BULK MATERIAL DELIVERY",
-    title: "FROM LOAD",
-    highlight: "TO PROJECT SITE.",
+    category: "A RELIABLE SUPPLY PARTNER.",
+    title: "Behind every successful construction project.",
+    highlight: "FROM LOAD TO PROJECT SITE.",
     description:
       "Bulk construction materials such as stone and aggregates are transported toward active infrastructure and development sites.",
     materials: "AGGREGATES • STONE • BULK MATERIAL • TRANSPORT",
